@@ -158,14 +158,6 @@ All data is synthetic but geographically accurate, representing:
 
 ---
 
-## 👨‍💻 Author
-
-**Mohamed Ahmed**  
-Algorithms Course Final Project — 2026
-
-[LinkedIn]:https://www.linkedin.com/feed/update/urn:li:activity:7459550444005109760/
-
----
 
 ## 📜 License
 
